@@ -5,6 +5,8 @@ you already have. It treats your **Liked Songs plus every playlist you own** as 
 Crate, proposes a better set of playlists with explicit identities, and, once approved,
 creates and maintains those playlists in your account without letting them drift.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=spotify)
+
 It never adds music from outside your crate, never touches Liked Songs, and never modifies
 or deletes your original playlists.
 
